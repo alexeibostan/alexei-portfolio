@@ -15,7 +15,6 @@ const NAV_ITEMS = [
   { href: "#experience", key: "experience" },
   { href: "#work", key: "work" },
   { href: "#craft", key: "craft" },
-  { href: "#ai", key: "ai" },
   { href: "#connect", key: "connect" },
 ] as const;
 

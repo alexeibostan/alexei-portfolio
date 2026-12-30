@@ -2,13 +2,13 @@ import type { Skill } from '@/types';
 
 export const skills: Skill[] = [
   { name: "Next.js", category: "Frontend", years: "3+", contextLine: "My go-to framework for production apps: Tenpu, Pulse, and this portfolio." },
-  { name: "React", category: "Frontend", years: "4+", contextLine: "Used across every role since Deliverect, from component libraries to the full DraughtsAI platform." },
+  { name: "React", category: "Frontend", years: "4+", contextLine: "Used across every role since Deliverect, from component libraries to the Pulse analytics dashboard." },
   { name: "Angular", category: "Frontend", years: "9+", contextLine: "Foundation of my early career. Consumer finance at Kirey Group and digital banking at Mobilesoft." },
   { name: "Vue.js", category: "Frontend", years: "2+", contextLine: "Building a P&ID digitalization tool for chemical engineering at Bostan Software." },
   { name: "TypeScript", category: "Frontend", years: "9+", contextLine: "Since Angular 2 made it standard. Strict mode advocate across every project since the start of my career." },
   { name: "Python", category: "Backend", years: "1+", contextLine: "Backend work at Deliverect: FastAPI, Celery, data pipelines." },
   { name: "FastAPI", category: "Backend", years: "1+", contextLine: "API services behind the Pulse analytics platform at Deliverect." },
-  { name: "Node.js", category: "Backend", years: "3+", contextLine: "Server-side foundation for DraughtsAI and multiple Bostan Software projects." },
+  { name: "Node.js", category: "Backend", years: "3+", contextLine: "Server-side foundation for multiple Bostan Software projects." },
   { name: "tRPC", category: "Backend", years: "1+", contextLine: "Type-safe API layer for the Tenpu procurement platform." },
   { name: "Prisma", category: "Backend", years: "1+", contextLine: "ORM for PostgreSQL in Tenpu's enterprise procurement system." },
   { name: "PostgreSQL", category: "Backend", years: "2+", contextLine: "Primary relational database across Tenpu and Deliverect projects." },
@@ -34,5 +34,5 @@ export const skills: Skill[] = [
   { name: "Testing Library", category: "Testing", years: "3+", contextLine: "Component testing for Deliverect's design system and product suite." },
   { name: "Storybook", category: "Tools", years: "2+", contextLine: "Component documentation and visual testing for Deliverect's design system." },
   { name: "Celery", category: "Backend", years: "1+", contextLine: "Async task queues for data pipeline processing at Deliverect." },
-  { name: "Bun", category: "Tools", years: "1+", contextLine: "Runtime and package manager for DraughtsAI and this portfolio's build toolchain." },
+  { name: "Bun", category: "Tools", years: "1+", contextLine: "Runtime and package manager for this portfolio's build toolchain." },
 ];

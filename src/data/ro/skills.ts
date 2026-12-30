@@ -2,13 +2,13 @@ import type { Skill } from '@/types';
 
 export const skills: Skill[] = [
   { name: "Next.js", category: "Frontend", years: "3+", contextLine: "Framework-ul meu preferat pentru aplicații în producție: Tenpu, Pulse și acest portfolio." },
-  { name: "React", category: "Frontend", years: "4+", contextLine: "Folosit în fiecare rol de la Deliverect, de la biblioteci de componente la platforma completă DraughtsAI." },
+  { name: "React", category: "Frontend", years: "4+", contextLine: "Folosit în fiecare rol de la Deliverect, de la biblioteci de componente la dashboard-ul analitic Pulse." },
   { name: "Angular", category: "Frontend", years: "9+", contextLine: "Baza carierei mele timpurii. Finanțe de consum la Kirey Group și banking digital la Mobilesoft." },
   { name: "Vue.js", category: "Frontend", years: "2+", contextLine: "Construirea unui instrument de digitalizare P&ID pentru inginerie chimică la Bostan Software." },
   { name: "TypeScript", category: "Frontend", years: "9+", contextLine: "De când Angular 2 l-a făcut standard. Susținător al strict mode în fiecare proiect de la începutul carierei." },
   { name: "Python", category: "Backend", years: "1+", contextLine: "Lucru backend la Deliverect: FastAPI, Celery, pipeline-uri de date." },
   { name: "FastAPI", category: "Backend", years: "1+", contextLine: "Servicii API în spatele platformei analitice Pulse la Deliverect." },
-  { name: "Node.js", category: "Backend", years: "3+", contextLine: "Fundația server-side pentru DraughtsAI și multiple proiecte Bostan Software." },
+  { name: "Node.js", category: "Backend", years: "3+", contextLine: "Fundația server-side pentru multiple proiecte Bostan Software." },
   { name: "tRPC", category: "Backend", years: "1+", contextLine: "Nivel API type-safe pentru platforma de achiziții Tenpu." },
   { name: "Prisma", category: "Backend", years: "1+", contextLine: "ORM pentru PostgreSQL în sistemul enterprise de achiziții Tenpu." },
   { name: "PostgreSQL", category: "Backend", years: "2+", contextLine: "Bază de date relațională principală în proiectele Tenpu și Deliverect." },
@@ -34,5 +34,5 @@ export const skills: Skill[] = [
   { name: "Testing Library", category: "Testing", years: "3+", contextLine: "Testarea componentelor pentru design system-ul și suita de produse Deliverect." },
   { name: "Storybook", category: "Tools", years: "2+", contextLine: "Documentarea componentelor și testare vizuală pentru design system-ul Deliverect." },
   { name: "Celery", category: "Backend", years: "1+", contextLine: "Cozi de task-uri asincrone pentru procesarea pipeline-urilor de date la Deliverect." },
-  { name: "Bun", category: "Tools", years: "1+", contextLine: "Runtime și manager de pachete pentru DraughtsAI și toolchain-ul de build al acestui portfolio." },
+  { name: "Bun", category: "Tools", years: "1+", contextLine: "Runtime și manager de pachete pentru toolchain-ul de build al acestui portfolio." },
 ];

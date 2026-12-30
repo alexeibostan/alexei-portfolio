@@ -65,7 +65,7 @@ export function ConnectSection() {
       <div className="flex items-center gap-3 mb-10">
         <div className="w-10 h-px bg-white/10" />
         <span className="font-mono-brand text-xs tracking-[2px] opacity-60">
-          05
+          04
         </span>
         <div className="w-10 h-px bg-white/10" />
       </div>

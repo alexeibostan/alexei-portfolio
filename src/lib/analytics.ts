@@ -36,8 +36,6 @@ export type SocialNetwork = "email" | "linkedin" | "github" | "instagram";
 export const analytics = {
   socialClick: (network: SocialNetwork) => saEvent(`social_click_${network}`),
   resumeDownload: () => saEvent("resume_download"),
-  outboundClick: (site: string, url: string) =>
-    saEvent(`outbound_click_${slugify(site)}`, { url }),
   languageAutoRedirect: (to: string, from: string) =>
     saEvent(`language_auto_redirect_${to}`, { from }),
   projectView: (projectName: string) =>

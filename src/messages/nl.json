@@ -3,7 +3,6 @@
     "story": "Verhaal",
     "work": "Werk",
     "craft": "Vakmanschap",
-    "ai": "AI",
     "connect": "Contact",
     "experience": "Ervaring",
     "skipToContent": "Naar de inhoud",
@@ -45,7 +44,6 @@
     "work": "Werk",
     "selectedProjects": "Geselecteerde Projecten",
     "craft": "Vakmanschap",
-    "ai": "AI",
     "now": "Nu"
   },
   "work": {
@@ -66,7 +64,7 @@
     "whySub": "Elke beslissing begint hier",
     "howIBuild": "Hoe ik bouw",
     "howValue": "Snel leveren · Feedback krijgen · Itereren",
-    "howSub": "Agile · CI/CD · Design Systems · Code Review · Mentoring",
+    "howSub": "Agile · CI/CD · AI-native workflow · Design Systems · Code Review · Mentoring",
     "whatIBuildWith": "Waarmee ik bouw",
     "whatValue": "React · Next.js · TypeScript",
     "whatSub": "en nog 30 meer",
@@ -93,19 +91,5 @@
     "subtitle": "Ik sta altijd open om in contact te komen met productmanagers, designers en mede-engineers die geloven dat de beste technologie gebouwd wordt met de gebruiker centraal.",
     "downloadResume": "Download CV (PDF)",
     "copyright": "© {year} Alexei Bostan · Gebouwd met Next.js"
-  },
-  "ai": {
-    "buildingWith": "Bouwen MET AI",
-    "buildingWithIntro": "AI-tools maken deel uit van mijn dagelijkse workflow. Niet als een shortcut, als een versterker.",
-    "buildingIn": "Bouwen IN AI",
-    "buildingInIntro": "Actief producten bouwen waar AI de kernervaring is, niet een functie.",
-    "active": "Actief",
-    "draughtsAiDescription": "Twee AI-modellen nemen het tegen elkaar op in realtime dampartijen met WebSocket-streaming, live meekijken en modelranglijsten op basis van ELO-ratings.",
-    "featureStreaming": "Realtime Streaming",
-    "featureStreamingDesc": "WebSocket-gestuurde live spelweergave",
-    "featureLeaderboard": "ELO-ranglijst",
-    "featureLeaderboardDesc": "Modelrankings bijgehouden per wedstrijd",
-    "featureArena": "Multi-model Arena",
-    "featureArenaDesc": "Elk LLM via OpenRouter API-integratie"
   }
 }
