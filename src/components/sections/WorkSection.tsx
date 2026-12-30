@@ -186,7 +186,7 @@ export function WorkSection({ projects }: WorkSectionProps) {
                     userSelected.current = true;
                     setFeaturedIndex(i);
                   }}
-                  className="group relative flex-1 bg-white/[0.02] border border-white/[0.08] rounded-lg p-4 cursor-pointer text-left hover:border-white/[0.15] hover:-translate-y-0.5 transition-all flex flex-col"
+                  className="group relative flex-1 min-w-0 bg-white/[0.02] border border-white/[0.08] rounded-lg p-4 cursor-pointer text-left hover:border-white/[0.15] hover:-translate-y-0.5 transition-all flex flex-col"
                 >
                   {/* Expand icon: the card opens in the featured panel above, it is not an external link */}
                   <Plus
@@ -196,7 +196,7 @@ export function WorkSection({ projects }: WorkSectionProps) {
                   />
 
                   {/* Project name */}
-                  <p className="text-[14px] font-semibold text-[#e8e4df] mb-1 pr-4">
+                  <p className="text-[14px] font-semibold text-[#e8e4df] mb-1 pr-4 break-words hyphens-auto">
                     {project.name}
                   </p>
 

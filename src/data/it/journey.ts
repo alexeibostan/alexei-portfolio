@@ -5,7 +5,7 @@ export const professionalJourney: JobEntry[] = [
     period: "Lug 2016 - Nov 2019",
     company: "Mobilesoft",
     role: "Frontend Developer",
-    description: "Ho iniziato un'applicazione con Angular 2-7 e l'ho fatta crescere fino a diventare la principale piattaforma digitale di Igea Banca. Ho utilizzato tecniche come il code splitting per ridurre la dimensione del bundle, RxJs e Reactive forms. Ho lavorato su piccoli progetti con NodeJS e MongoDB, e diverse app mobili ibride con Ionic e Appcelerator Titanium.",
+    description: "Ho iniziato un'applicazione con Angular 2-7 e l'ho fatta crescere fino a diventare la principale piattaforma digitale di Igea Banca. Ho utilizzato tecniche come il code splitting per ridurre la dimensione del bundle. Ho lavorato con RxJS e reactive forms. Ho lavorato anche su piccoli progetti con Node.js e MongoDB, e diverse app mobili ibride con Ionic e Appcelerator Titanium.",
     insight: "Dove ho imparato a costruire per utenti reali",
   },
   {
@@ -17,7 +17,7 @@ export const professionalJourney: JobEntry[] = [
   },
   {
     period: "Mag 2020 - Ott 2021",
-    company: "Kirey Group (Unicredit)",
+    company: "Kirey Group (UniCredit)",
     role: "Frontend Developer",
     description: "Ho aggiornato un'applicazione di finanza al consumo da Angular 7 ad Angular 8. Sono diventato il punto di riferimento per il frontend dell'applicazione di finanza al consumo. Ho refactorizzato diverse pagine per utilizzare più RxJS e ridurre i bug.",
     insight: "Diventare il punto di riferimento per il frontend",
@@ -30,10 +30,10 @@ export const professionalJourney: JobEntry[] = [
     insight: "Impatto full-stack su larga scala",
   },
   {
-    period: "2024-Presente",
+    period: "2024 - Presente",
     company: "Bostan Software Developments",
     role: "Proprietario e Consulente Part-time",
-    description: "Ho avviato un'azienda di consulenza software collaborando con un cliente universitario per innovare soluzioni digitali per processi di ingegneria chimica, specificamente nella digitalizzazione P&ID. Utilizzando VueJS, Tailwind CSS, shadcn-vue, vue-query, KonvaJS.",
+    description: "Ho avviato un'azienda di consulenza software collaborando con un cliente universitario per innovare soluzioni digitali per processi di ingegneria chimica, specificamente nella digitalizzazione P&ID. Utilizzando Vue.js, Tailwind CSS, shadcn-vue, vue-query, KonvaJS.",
     insight: "Gestire l'intero ciclo: costruire → rilasciare → ascoltare",
   },
   {
