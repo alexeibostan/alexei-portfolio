@@ -90,6 +90,66 @@
     "headline": "Laten we iets bouwen dat {ertoe doet}",
     "subtitle": "Werk je aan backendservices, infrastructuur of een full-stack product? Mail me en vertel wat je bouwt.",
     "downloadResume": "Download CV (PDF)",
-    "copyright": "© {year} Alexei Bostan · Gebouwd met Next.js"
+    "copyright": "© {year} Alexei Bostan · Gebouwd met Next.js",
+    "offer": "Weet je niet zeker of je webapp veilig genoeg is?",
+    "offerLink": "Bekijk de App Health Check"
+  },
+  "check": {
+    "metaTitle": "App Health Check – Alexei Bostan",
+    "metaDescription": "Een check van je webapp voor een vaste prijs: waar de beveiligingsrisico's zitten, wat je eerst oplost en of je kunt herstellen. € 950 of € 2.500, exclusief btw.",
+    "label": "App Health Check",
+    "headline": "Is je webapp {veilig genoeg}?",
+    "intro": "Voor kleine bedrijven die afhankelijk zijn van een webapp, maar niemand hebben om die te controleren. Voor een vaste prijs weet je waar de beveiligingsrisico's zitten en wat je eerst moet oplossen.",
+    "price": "€ 950 of € 2.500, exclusief btw",
+    "cta": "Plan een gratis gesprek van 20 minuten",
+    "mailSubject": "App Health Check: kennismaking",
+    "sizesHeading": "Kies een formaat",
+    "exVat": "exclusief btw",
+    "smallName": "Snelle check",
+    "smallTime": "Klaar binnen twee weken",
+    "smallFor": "Voor een eerste, eerlijk oordeel.",
+    "fullName": "Volledige check",
+    "fullTime": "Klaar binnen vier weken",
+    "fullFor": "Om te beslissen wat je met de app doet.",
+    "coverHeading": "Waar ik naar kijk",
+    "cover": [
+      "Verouderde packages met bekende beveiligingslekken",
+      "Wachtwoorden en sleutels die in de code staan",
+      "Wie toegang heeft tot de code en de hosting",
+      "Inloggen en gebruikersrechten",
+      "Of een back-up kan worden teruggezet",
+      "Hoe nieuwe versies worden uitgebracht en bewaakt"
+    ],
+    "coverNote": "De Snelle check omvat de eerste drie. De Volledige check omvat alle zes.",
+    "stepsHeading": "Zo werkt het",
+    "steps": [
+      "We hebben een gratis gesprek van 20 minuten. Past je app niet, dan zeg ik dat voordat je iets betaalt.",
+      "Je geeft me alleen-lezen toegang tot de code en de hosting.",
+      "Ik doe de check en schrijf alles op.",
+      "We nemen de resultaten door in een gesprek. Het rapport is van jou."
+    ],
+    "fitHeading": "Goed om te weten",
+    "fit": [
+      "Eén app tot ongeveer 50.000 regels code, gebouwd met TypeScript, Node.js, React, Next.js, Angular, Vue of Python.",
+      "Het is een beoordeling, geen penetratietest of certificaat. Geen enkele check kan beloven dat een app volledig veilig is.",
+      "Problemen oplossen en de app verhuizen zijn niet inbegrepen.",
+      "Ik doe het werk zelf, één check tegelijk."
+    ],
+    "aboutHeading": "Wie doet de check",
+    "about": "Ik ben Alexei Bostan, senior software engineer met {years}+ jaar ervaring met software voor banken, restaurants en aanbestedingen. Naast mijn baan run ik Bostan Software Developments.",
+    "aboutLink": "Bekijk mijn werk",
+    "smallItems": [
+      "De vijf belangrijkste risico's",
+      "Per risico wat er mis kan gaan en hoe je het oplost",
+      "Een gesprek van 30 minuten om ze door te nemen"
+    ],
+    "fullItems": [
+      "Een samenvatting van één pagina in gewone taal: houden, repareren of vervangen",
+      "Tot tien risico's op volgorde van belang, elk met oplossing en globale omvang",
+      "Een plan voor 90 dagen dat je eigen ontwikkelaar kan volgen",
+      "Een gesprek van een uur om alles door te nemen"
+    ],
+    "smallPrice": "€ 950",
+    "fullPrice": "€ 2.500"
   }
 }

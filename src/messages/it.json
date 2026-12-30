@@ -90,6 +90,66 @@
     "headline": "Costruiamo qualcosa che {conta}",
     "subtitle": "Lavori su servizi backend, infrastruttura o un prodotto full-stack? Scrivimi e raccontami cosa stai costruendo.",
     "downloadResume": "Scarica Curriculum (PDF)",
-    "copyright": "© {year} Alexei Bostan · Costruito con Next.js"
+    "copyright": "© {year} Alexei Bostan · Costruito con Next.js",
+    "offer": "Non sai se la tua app web è abbastanza sicura?",
+    "offerLink": "Scopri l'App Health Check"
+  },
+  "check": {
+    "metaTitle": "App Health Check – Alexei Bostan",
+    "metaDescription": "Un controllo a prezzo fisso della tua app web: dove sono i rischi di sicurezza, cosa sistemare per primo e se potresti ripristinarla. 950 € o 2.500 €, IVA esclusa.",
+    "label": "App Health Check",
+    "headline": "La tua app web è {abbastanza sicura}?",
+    "intro": "Per piccole aziende che dipendono da un'app web, ma non hanno nessuno che la controlli. A un prezzo fisso scopri dove sono i rischi di sicurezza e cosa sistemare per primo.",
+    "price": "950 € o 2.500 €, IVA esclusa",
+    "cta": "Prenota una chiamata gratuita di 20 minuti",
+    "mailSubject": "App Health Check: chiamata introduttiva",
+    "sizesHeading": "Scegli la versione",
+    "exVat": "IVA esclusa",
+    "smallName": "Controllo rapido",
+    "smallTime": "Consegna entro due settimane",
+    "smallFor": "Per un primo parere onesto.",
+    "fullName": "Controllo completo",
+    "fullTime": "Consegna entro quattro settimane",
+    "fullFor": "Per decidere cosa fare dell'app.",
+    "coverHeading": "Cosa controllo",
+    "cover": [
+      "Pacchetti obsoleti con falle di sicurezza note",
+      "Password e chiavi esposte nel codice",
+      "Chi ha accesso al codice e all'hosting",
+      "Accesso e permessi degli utenti",
+      "Se un backup può essere ripristinato",
+      "Come vengono rilasciate e monitorate le nuove versioni"
+    ],
+    "coverNote": "Il Controllo rapido copre i primi tre punti. Il Controllo completo li copre tutti e sei.",
+    "stepsHeading": "Come funziona",
+    "steps": [
+      "Facciamo una chiamata gratuita di 20 minuti. Se la tua app non è adatta, te lo dico prima che tu paghi qualcosa.",
+      "Mi dai accesso in sola lettura al codice e all'hosting.",
+      "Eseguo il controllo e metto tutto per iscritto.",
+      "Esaminiamo i risultati in una chiamata. Il report è tuo."
+    ],
+    "fitHeading": "Buono a sapersi",
+    "fit": [
+      "Un'app fino a circa 50.000 righe di codice, sviluppata con TypeScript, Node.js, React, Next.js, Angular, Vue o Python.",
+      "È una revisione, non un penetration test né una certificazione. Nessun controllo può promettere che un'app sia del tutto sicura.",
+      "La correzione dei problemi e la migrazione dell'app non sono incluse.",
+      "Svolgo il lavoro di persona, un controllo alla volta."
+    ],
+    "aboutHeading": "Chi esegue il controllo",
+    "about": "Sono Alexei Bostan, senior software engineer con {years}+ anni di esperienza nel software per banche, ristorazione e appalti pubblici. Accanto al mio lavoro gestisco Bostan Software Developments.",
+    "aboutLink": "Guarda i miei lavori",
+    "smallItems": [
+      "I cinque rischi più importanti",
+      "Per ciascuno, cosa può andare storto e come risolverlo",
+      "Una chiamata di 30 minuti per esaminarli insieme"
+    ],
+    "fullItems": [
+      "Un riepilogo di una pagina in parole semplici: tenere, riparare o sostituire",
+      "Fino a dieci rischi in ordine di importanza, ciascuno con soluzione e impegno indicativo",
+      "Un piano di 90 giorni che il tuo sviluppatore può seguire",
+      "Una chiamata di un'ora per esaminare tutto insieme"
+    ],
+    "smallPrice": "950 €",
+    "fullPrice": "2.500 €"
   }
 }

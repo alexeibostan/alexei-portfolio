@@ -1,9 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useTranslations } from "next-intl";
+import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
 import { Mail, Linkedin, Github, Instagram } from "lucide-react";
 import { analytics, type SocialNetwork } from "@/lib/analytics";
+import { CHECK_PATH } from "@/lib/routes";
 import { CONTACT_EMAIL, RESUME_PATH } from "@/lib/contact";
 
 const socialLinks: {
@@ -55,6 +57,7 @@ function parseHeadlineWords(text: string): { text: string; gold: boolean }[] {
 
 export function ConnectSection() {
   const t = useTranslations("connect");
+  const locale = useLocale();
   return (
     <section
       id="connect"
@@ -121,6 +124,18 @@ export function ConnectSection() {
           {"↓ " + t("downloadResume")}
         </a>
       </div>
+
+      {/* Paid offer */}
+      <p className="mt-10 text-sm text-white/60">
+        {t("offer")}{" "}
+        <Link
+          href={`/${locale}/${CHECK_PATH}`}
+          onClick={() => analytics.offerView()}
+          className="inline-block py-3 text-[#e8e4df] underline decoration-white/40 underline-offset-4 hover:decoration-white"
+        >
+          {t("offerLink")}
+        </Link>
+      </p>
     </section>
   );
 }

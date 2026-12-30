@@ -90,6 +90,66 @@
     "headline": "Să construim ceva care {contează}",
     "subtitle": "Lucrezi la servicii backend, infrastructură sau un produs full-stack? Scrie-mi și spune-mi ce construiești.",
     "downloadResume": "Descarcă CV (PDF)",
-    "copyright": "© {year} Alexei Bostan · Construit cu Next.js"
+    "copyright": "© {year} Alexei Bostan · Construit cu Next.js",
+    "offer": "Nu știi dacă aplicația ta web este suficient de sigură?",
+    "offerLink": "Vezi App Health Check"
+  },
+  "check": {
+    "metaTitle": "App Health Check – Alexei Bostan",
+    "metaDescription": "O verificare la preț fix a aplicației tale web: unde sunt riscurile de securitate, ce repari mai întâi și dacă o poți restaura. 950 € sau 2.500 €, fără TVA.",
+    "label": "App Health Check",
+    "headline": "Aplicația ta web este {suficient de sigură}?",
+    "intro": "Pentru companii mici care depind de o aplicație web, dar nu au pe nimeni care să o verifice. La un preț fix, afli unde sunt riscurile de securitate și ce trebuie reparat mai întâi.",
+    "price": "950 € sau 2.500 €, fără TVA",
+    "cta": "Programează o discuție gratuită de 20 de minute",
+    "mailSubject": "App Health Check: discuție introductivă",
+    "sizesHeading": "Alege varianta",
+    "exVat": "fără TVA",
+    "smallName": "Verificare rapidă",
+    "smallTime": "Livrare în cel mult două săptămâni",
+    "smallFor": "Pentru o primă părere sinceră.",
+    "fullName": "Verificare completă",
+    "fullTime": "Livrare în cel mult patru săptămâni",
+    "fullFor": "Pentru a decide ce faci cu aplicația.",
+    "coverHeading": "Ce verific",
+    "cover": [
+      "Pachete învechite cu vulnerabilități cunoscute",
+      "Parole și chei expuse în cod",
+      "Cine are acces la cod și la găzduire",
+      "Autentificarea și permisiunile utilizatorilor",
+      "Dacă o copie de rezervă poate fi restaurată",
+      "Cum sunt lansate și monitorizate versiunile noi"
+    ],
+    "coverNote": "Verificarea rapidă acoperă primele trei puncte. Verificarea completă le acoperă pe toate șase.",
+    "stepsHeading": "Cum funcționează",
+    "steps": [
+      "Avem o discuție gratuită de 20 de minute. Dacă aplicația ta nu se potrivește, îți spun înainte să plătești ceva.",
+      "Îmi dai acces doar pentru citire la cod și la găzduire.",
+      "Fac verificarea și notez totul.",
+      "Parcurgem rezultatele într-o discuție. Raportul îți aparține."
+    ],
+    "fitHeading": "Bine de știut",
+    "fit": [
+      "O aplicație de până la aproximativ 50.000 de linii de cod, construită cu TypeScript, Node.js, React, Next.js, Angular, Vue sau Python.",
+      "Este o analiză, nu un test de penetrare și nici un certificat. Nicio verificare nu poate promite că o aplicație este complet sigură.",
+      "Repararea problemelor și mutarea aplicației nu sunt incluse.",
+      "Fac munca personal, câte o verificare pe rând."
+    ],
+    "aboutHeading": "Cine face verificarea",
+    "about": "Sunt Alexei Bostan, senior software engineer cu {years}+ ani de experiență în software pentru bănci, restaurante și achiziții publice. Pe lângă locul meu de muncă, conduc Bostan Software Developments.",
+    "aboutLink": "Vezi proiectele mele",
+    "smallItems": [
+      "Cele mai importante cinci riscuri",
+      "Pentru fiecare, ce poate merge prost și cum se rezolvă",
+      "O discuție de 30 de minute pentru a le parcurge"
+    ],
+    "fullItems": [
+      "Un rezumat de o pagină, pe înțelesul tuturor: păstrezi, repari sau înlocuiești",
+      "Până la zece riscuri în ordinea importanței, fiecare cu soluție și efort estimat",
+      "Un plan pe 90 de zile pe care îl poate urma dezvoltatorul tău",
+      "O discuție de o oră pentru a parcurge totul"
+    ],
+    "smallPrice": "950 €",
+    "fullPrice": "2.500 €"
   }
 }

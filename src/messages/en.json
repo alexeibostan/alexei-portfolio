@@ -90,6 +90,66 @@
     "headline": "Let's build something that {matters}",
     "subtitle": "Working on backend services, infrastructure or a full-stack product? Email me and tell me what you are building.",
     "downloadResume": "Download Résumé (PDF)",
-    "copyright": "© {year} Alexei Bostan · Built with Next.js"
+    "copyright": "© {year} Alexei Bostan · Built with Next.js",
+    "offer": "Not sure your web app is safe enough?",
+    "offerLink": "See the App Health Check"
+  },
+  "check": {
+    "metaTitle": "App Health Check – Alexei Bostan",
+    "metaDescription": "A fixed-price check of your web app: where the security risks are, what to fix first and whether you could recover. €950 or €2,500, excluding VAT.",
+    "label": "App Health Check",
+    "headline": "Is your web app {safe enough}?",
+    "intro": "For small companies that depend on a web app, but have nobody to check it. For a fixed price, you learn where the security risks are and what to fix first.",
+    "price": "€950 or €2,500, excluding VAT",
+    "cta": "Plan a free 20-minute call",
+    "mailSubject": "App Health Check: intro call",
+    "sizesHeading": "Choose a size",
+    "exVat": "excluding VAT",
+    "smallName": "Quick check",
+    "smallTime": "Delivered within two weeks",
+    "smallFor": "For a first, honest opinion.",
+    "fullName": "Full check",
+    "fullTime": "Delivered within four weeks",
+    "fullFor": "For deciding what to do with the app.",
+    "coverHeading": "What I look at",
+    "cover": [
+      "Outdated packages with known security holes",
+      "Passwords and keys exposed in the code",
+      "Who has access to the code and hosting",
+      "Login and user permissions",
+      "Whether a backup can be restored",
+      "How new versions are released and monitored"
+    ],
+    "coverNote": "The Quick check covers the first three. The Full check covers all six.",
+    "stepsHeading": "How it works",
+    "steps": [
+      "We have a free 20-minute call. If your app is not a good fit, I say so before you pay anything.",
+      "You give me read-only access to the code and hosting.",
+      "I do the check and write everything down.",
+      "We go through the results in a call. The report is yours."
+    ],
+    "fitHeading": "Good to know",
+    "fit": [
+      "One app of up to about 50,000 lines of code, built with TypeScript, Node.js, React, Next.js, Angular, Vue or Python.",
+      "It is a review, not a penetration test or a certificate. No check can promise that an app is fully secure.",
+      "Fixing the problems and moving the app are not included.",
+      "I do the work myself, one check at a time."
+    ],
+    "aboutHeading": "Who does the check",
+    "about": "I'm Alexei Bostan, a senior software engineer with {years}+ years in banking, restaurant technology and procurement software. I run Bostan Software Developments alongside my job.",
+    "aboutLink": "See my work",
+    "smallItems": [
+      "The five most important risks",
+      "What could go wrong and how to fix it, for each one",
+      "A 30-minute call to go through them"
+    ],
+    "fullItems": [
+      "A one-page summary in plain language: keep, repair or replace",
+      "Up to ten risks, ranked, each with its fix and rough size",
+      "A 90-day plan your own developer can follow",
+      "A one-hour call to go through it"
+    ],
+    "smallPrice": "€950",
+    "fullPrice": "€2,500"
   }
 }
