@@ -89,7 +89,7 @@
   "connect": {
     "headline": "Let's build something that {matters}",
     "subtitle": "I'm always open to connecting with product managers, designers, and fellow engineers who believe the best technology is built with the user at its heart.",
-    "downloadResume": "Download Resume (PDF)",
+    "downloadResume": "Download Résumé (PDF)",
     "copyright": "© {year} Alexei Bostan · Built with Next.js"
   }
 }

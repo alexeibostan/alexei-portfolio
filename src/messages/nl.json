@@ -20,8 +20,8 @@
   },
   "metadata": {
     "title": "Alexei Bostan – Senior Software Engineer",
-    "description": "Senior Software Engineer met {years}+ jaar ervaring in het bouwen van schaalbare webapplicaties met React, Next.js, Python & FastAPI. Gespecialiseerd in enterprise oplossingen en moderne webontwikkeling.",
-    "keywords": "Senior Software Engineer, React Developer, Next.js Expert, Python Developer, FastAPI, Full Stack Developer, JavaScript, TypeScript, Webontwikkeling",
+    "description": "Senior Software Engineer die code en klantwaarde verbindt. Bouwt al {years}+ jaar full-stack software met empathie voor de gebruiker als kern.",
+    "keywords": "Senior Software Engineer, Full-Stack Developer, React, Next.js, TypeScript, Node.js, Product-Minded Engineer, Empathie voor gebruikers, Software Engineering, JavaScript, Webontwikkeling",
     "siteName": "Alexei Bostan Portfolio",
     "authorName": "Alexei Bostan",
     "authorJobTitle": "Senior Software Engineer"
@@ -67,7 +67,7 @@
     "howSub": "Agile · CI/CD · AI-native workflow · Design Systems · Code Review · Mentoring",
     "whatIBuildWith": "Waarmee ik bouw",
     "whatValue": "React · Next.js · TypeScript",
-    "whatSub": "en nog 30 meer",
+    "whatSub": "en nog 30 andere",
     "whatUsersSee": "Wat gebruikers zien",
     "whatMakesItWork": "Wat het laat werken",
     "whatKeepsItSolid": "Wat het solide houdt",
@@ -75,7 +75,7 @@
     "backendAndData": "Backend & Data",
     "devopsAndTesting": "DevOps & Testing",
     "years": "jaar",
-    "clickToExplore": "Klik op een vaardigheid om te zien hoe ik het heb gebruikt",
+    "clickToExplore": "Klik op een vaardigheid om te zien hoe ik die heb gebruikt",
     "partOfToolkit": "Onderdeel van mijn {category} toolkit",
     "languagesISpeak": "Talen die ik spreek",
     "english": "Engels",
@@ -84,7 +84,7 @@
     "dutch": "Nederlands",
     "fluent": "Vloeiend",
     "native": "Moedertaal",
-    "conversational": "Conversationeel"
+    "conversational": "Gespreksniveau"
   },
   "connect": {
     "headline": "Laten we iets bouwen dat {ertoe doet}",
