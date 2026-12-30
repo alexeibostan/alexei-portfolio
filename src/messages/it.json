@@ -3,7 +3,6 @@
     "story": "Storia",
     "work": "Lavoro",
     "craft": "Mestiere",
-    "ai": "AI",
     "connect": "Contatti",
     "experience": "Esperienza",
     "skipToContent": "Vai al contenuto",
@@ -45,7 +44,6 @@
     "work": "Lavoro",
     "selectedProjects": "Progetti Selezionati",
     "craft": "Mestiere",
-    "ai": "AI",
     "now": "Ora"
   },
   "work": {
@@ -66,7 +64,7 @@
     "whySub": "Ogni decisione parte da qui",
     "howIBuild": "Come costruisco",
     "howValue": "Spedisci veloce · Raccogli feedback · Itera",
-    "howSub": "Agile · CI/CD · Design Systems · Code Review · Mentoring",
+    "howSub": "Agile · CI/CD · AI-native workflow · Design Systems · Code Review · Mentoring",
     "whatIBuildWith": "Con cosa costruisco",
     "whatValue": "React · Next.js · TypeScript",
     "whatSub": "e altri 30",
@@ -93,9 +91,5 @@
     "subtitle": "Sono sempre aperto a connettermi con product manager, designer e colleghi ingegneri che credono che la migliore tecnologia sia costruita con l'utente al centro.",
     "downloadResume": "Scarica Curriculum (PDF)",
     "copyright": "© {year} Alexei Bostan · Costruito con Next.js"
-  },
-  "ai": {
-    "buildingWith": "Costruire CON l'AI",
-    "buildingWithIntro": "Gli strumenti AI fanno parte del mio flusso di lavoro quotidiano. Non come una scorciatoia, come un moltiplicatore."
   }
 }

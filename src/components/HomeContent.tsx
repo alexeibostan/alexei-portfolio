@@ -2,9 +2,7 @@ import { HeroSection } from '@/components/sections/HeroSection';
 import { TimelineSection } from '@/components/sections/TimelineSection';
 import { WorkSection } from '@/components/sections/WorkSection';
 import { CraftSection } from '@/components/sections/CraftSection';
-import { AISection } from '@/components/sections/AISection';
 import { ConnectSection } from '@/components/sections/ConnectSection';
-import { aiTools } from '@/data/aiTools';
 import { SiteHeader } from '@/components/SiteHeader';
 import { SiteFooter } from '@/components/SiteFooter';
 import { yearsOfExperience } from '@/lib/career';
@@ -45,7 +43,6 @@ export default async function HomeContent({ locale }: { locale: string }) {
         <TimelineSection journey={professionalJourney} />
         <WorkSection projects={projects} />
         <CraftSection skills={skills} />
-        <AISection aiTools={aiTools} />
         <ConnectSection />
       </main>
       <SiteFooter />

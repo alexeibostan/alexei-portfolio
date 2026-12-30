@@ -41,9 +41,9 @@ src/
 │   └── [locale]/               # Locale-based dynamic routing
 │       ├── layout.tsx          # i18n-aware layout
 │       ├── Body.tsx            # Body wrapper with language detection
-│       └── page.tsx            # Single-page portfolio (hero, work, craft, AI, connect sections)
+│       └── page.tsx            # Single-page portfolio (hero, work, craft, connect sections)
 ├── components/
-│   ├── sections/               # Page sections (Hero, Timeline, Work, Craft, AI, Connect)
+│   ├── sections/               # Page sections (Hero, Timeline, Work, Craft, Connect)
 │   ├── SiteHeader.tsx          # Sticky header: skip link, section nav, language switcher
 │   ├── SiteFooter.tsx          # Copyright / business details
 │   ├── StructuredData.tsx      # JSON-LD schema renderer
@@ -51,7 +51,7 @@ src/
 │   └── Providers.tsx
 ├── data/                       # Static portfolio content
 │   ├── en/, nl/, it/, ro/      # Locale-specific data: projects, journey, skills
-│   └── aiTools.ts, methodologies.ts  # Locale-independent data
+│   └── methodologies.ts        # Locale-independent data
 ├── messages/                   # i18n translation JSON files (en, nl, it, ro)
 ├── lib/
 │   ├── utils.ts                # cn() — clsx + tailwind-merge

@@ -37,12 +37,6 @@ export type Skill = {
   contextLine?: string;
 };
 
-export type AITool = {
-  name: string;
-  description: string;
-  iconPath: string;
-};
-
 export type Methodology = {
   name: string;
   description?: string;

@@ -3,7 +3,6 @@
     "story": "Story",
     "work": "Work",
     "craft": "Craft",
-    "ai": "AI",
     "connect": "Connect",
     "experience": "Experience",
     "skipToContent": "Skip to content",
@@ -45,7 +44,6 @@
     "work": "Work",
     "selectedProjects": "Selected Projects",
     "craft": "Craft",
-    "ai": "AI",
     "now": "Now"
   },
   "work": {
@@ -66,7 +64,7 @@
     "whySub": "Every decision starts here",
     "howIBuild": "How I build",
     "howValue": "Ship fast · Get feedback · Iterate",
-    "howSub": "Agile · CI/CD · Design Systems · Code Review · Mentoring",
+    "howSub": "Agile · CI/CD · AI-native workflow · Design Systems · Code Review · Mentoring",
     "whatIBuildWith": "What I build with",
     "whatValue": "React · Next.js · TypeScript",
     "whatSub": "and 30 more",
@@ -93,9 +91,5 @@
     "subtitle": "I'm always open to connecting with product managers, designers, and fellow engineers who believe the best technology is built with the user at its heart.",
     "downloadResume": "Download Resume (PDF)",
     "copyright": "© {year} Alexei Bostan · Built with Next.js"
-  },
-  "ai": {
-    "buildingWith": "Building WITH AI",
-    "buildingWithIntro": "AI tools are part of my daily engineering workflow. Not as a shortcut, as a multiplier."
   }
 }
