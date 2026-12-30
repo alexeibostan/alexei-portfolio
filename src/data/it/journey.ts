@@ -9,11 +9,11 @@ export const professionalJourney: JobEntry[] = [
     insight: "Dove ho imparato a costruire per utenti reali",
   },
   {
-    period: "2019 - 2020",
-    company: "Dedagroup",
-    role: "Developer",
-    description: "Sviluppatore su progetti software enterprise.",
-    insight: "Costruire software enterprise",
+    period: "Nov 2019 - Mag 2020",
+    company: "MC Engineering",
+    role: "Consulente IT",
+    description: "Consulente presso Dedagroup, per il cliente Intesa Sanpaolo. Ho sviluppato frontend bancari con framework personalizzati basati su Angular 7 e su GWT con Java.",
+    insight: "Frontend bancari per Intesa Sanpaolo",
   },
   {
     period: "Mag 2020 - Ott 2021",
@@ -26,7 +26,7 @@ export const professionalJourney: JobEntry[] = [
     period: "Nov 2021 - Set 2025",
     company: "Deliverect",
     role: "Senior Software Engineer",
-    description: "Promosso a Senior Software Engineer durante il mio percorso. Ho iniziato con prodotti di marketing in Next.js e ho costruito la prima iterazione del design system di Deliverect (2022–2023). Dal 2023 al 2025 ho lavorato su frontend e backend della dashboard di analisi Pulse, con Python, FastAPI, Celery e PostgreSQL, MongoDB e BigQuery. Ho guidato iniziative tecniche e fatto da mentore ai membri del team.",
+    description: "Promosso a Senior Software Engineer durante il mio percorso. Ho iniziato con prodotti di marketing in Next.js e ho costruito la prima iterazione del design system di Deliverect (2022–2023). Dal 2023 al 2025 ho lavorato su frontend e backend della dashboard di analisi Pulse, con Python, FastAPI, Celery e PostgreSQL, MongoDB e BigQuery. Ho guidato iniziative tecniche e fatto da mentore ai membri del team. Ho lavorato anche per quasi due anni, attraverso diversi cambi di direzione del prodotto, a Pulse Sentinel, che rileva e previene le interruzioni dei ristoranti sulle app di consegna.",
     insight: "Impatto full-stack su larga scala",
   },
   {
@@ -40,7 +40,7 @@ export const professionalJourney: JobEntry[] = [
     period: "Nov 2025 - Presente",
     company: "Tenpu",
     role: "Senior Software Engineer",
-    description: "Costruisco una piattaforma di procurement enterprise che aiuta gli acquirenti pubblici a gestire i processi RFI e RFP in modo efficiente. Lavoro sull'intero stack con Next.js, TypeScript, tRPC, Zod, Tailwind UI, Remirror, Prisma e PostgreSQL su Azure. Influenzo le decisioni tecniche, assumo la responsabilità delle funzionalità e mi concentro sulla creazione di prodotti che soddisfano i clienti.",
-    insight: "Unire codice e valore per il cliente",
+    description: "Costruisco una piattaforma di procurement enterprise che aiuta gli acquirenti pubblici a gestire i processi RFI e RFP. Ho costruito l'elaborazione in background con NATS JetStream e quattro servizi worker, dal codice applicativo alla produzione su Kubernetes. Ho spostato l'ambiente di sviluppo su un nuovo cloud provider, reso i rilasci più sicuri e configurato il monitoraggio con Prometheus e Grafana. Sviluppo anche funzionalità di prodotto con Next.js, TypeScript, tRPC, Prisma e PostgreSQL e contribuisco a definire gli standard del team.",
+    insight: "Servizi backend e l'infrastruttura che li sostiene",
   },
 ];

@@ -20,7 +20,7 @@ const CATEGORY_MAP: Record<string, string> = {
   Testing: "devopsTesting",
 };
 
-const CATEGORY_ORDER = ["frontendUI", "backendData", "devopsTesting"] as const;
+const CATEGORY_ORDER = ["backendData", "devopsTesting", "frontendUI"] as const;
 
 type MergedCategory = (typeof CATEGORY_ORDER)[number];
 
@@ -201,7 +201,7 @@ function SkillTile({
       </div>
       <div
         className={`font-mono-brand text-xs mt-0.5 ${!isActive ? 'text-white/50' : ''}`}
-        style={isActive ? { color: `${color}66` } : undefined}
+        style={isActive ? { color: `${color}CC` } : undefined}
       >
         {skill.years}
       </div>
@@ -229,7 +229,7 @@ function DetailStrip({
           ↑
         </span>
         <span
-          className="font-mono-brand text-xs text-secondary/50"
+          className="font-mono-brand text-xs text-secondary/80"
         >
           {tCraft("clickToExplore")}
         </span>
@@ -279,7 +279,7 @@ function DetailStrip({
             {skill.years} {tCraft("years")}
           </div>
           <div
-            className="font-mono-brand text-xs text-secondary/[0.55] uppercase tracking-[1px] mt-0.5"
+            className="font-mono-brand text-xs text-secondary/80 uppercase tracking-[1px] mt-0.5"
           >
             {categoryLabel}
           </div>
@@ -310,7 +310,7 @@ export function CraftSection({ skills }: CraftSectionProps) {
 
   const languages = [
     { code: "en", name: tCraft("english"), proficiency: tCraft("fluent") },
-    { code: "it", name: tCraft("italian"), proficiency: tCraft("fluent") },
+    { code: "it", name: tCraft("italian"), proficiency: tCraft("native") },
     { code: "ro", name: tCraft("romanian"), proficiency: tCraft("native") },
     { code: "nl", name: tCraft("dutch"), proficiency: tCraft("conversational") },
   ];
@@ -329,7 +329,7 @@ export function CraftSection({ skills }: CraftSectionProps) {
         <div className="max-w-6xl mx-auto">
           {/* Section header */}
           <div className="flex items-center gap-4 mb-12">
-            <span className="font-mono-brand text-xs text-[hsl(var(--primary))] opacity-60 tracking-[1px]">
+            <span className="font-mono-brand text-xs text-[hsl(var(--primary))] opacity-80 tracking-[1px]">
               03
             </span>
             <h2 className="font-display text-2xl text-[#e8e4df] font-light">
@@ -362,7 +362,7 @@ export function CraftSection({ skills }: CraftSectionProps) {
                 {/* Category header */}
                 <div className="flex items-baseline gap-2 mb-2.5">
                   <span
-                    className="font-mono-brand text-xs tracking-[2px] opacity-60"
+                    className="font-mono-brand text-xs tracking-[2px] opacity-90"
                     style={{ color: config.color }}
                   >
                     {tCraft(config.empathyKey)}

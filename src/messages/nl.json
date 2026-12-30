@@ -20,22 +20,22 @@
   },
   "metadata": {
     "title": "Alexei Bostan – Senior Software Engineer",
-    "description": "Senior Software Engineer die code en klantwaarde verbindt. Bouwt al {years}+ jaar full-stack software met empathie voor de gebruiker als kern.",
-    "keywords": "Senior Software Engineer, Full-Stack Developer, React, Next.js, TypeScript, Node.js, Product-Minded Engineer, Empathie voor gebruikers, Software Engineering, JavaScript, Webontwikkeling",
+    "description": "Senior Software Engineer die backendservices bouwt en de infrastructuur waarop ze draaien. {years}+ jaar full-stack ervaring met software voor banken, restaurants en aanbestedingen.",
+    "keywords": "Senior Software Engineer, Backend Engineer, Full-Stack Engineer, Infrastructuur, Kubernetes, NATS, Node.js, TypeScript, Python, PostgreSQL, Next.js, React",
     "siteName": "Alexei Bostan Portfolio",
     "authorName": "Alexei Bostan",
     "authorJobTitle": "Senior Software Engineer"
   },
   "hero": {
     "roleLabel": "Senior Software Engineer @ Tenpu",
-    "headline": "Software is een gesprek tussen de mensen die het {bouwen} en de mensen die het {gebruiken}.",
-    "payoff": "Ik zorg dat beide kanten gehoord worden.",
-    "stat1": "{years}+ jaar",
-    "stat2": "full-stack",
-    "stat3": "React",
-    "stat4": "Next.js",
-    "stat5": "TypeScript",
-    "stat6": "Node.js",
+    "headline": "Ik bouw {backendservices} en de {infrastructuur} waarop ze blijven draaien.",
+    "payoff": "{years}+ jaar ervaring met software voor banken, restaurants en aanbestedingen.",
+    "stat1": "full-stack",
+    "stat2": "TypeScript",
+    "stat3": "Node.js",
+    "stat4": "Python",
+    "stat5": "PostgreSQL",
+    "stat6": "Kubernetes",
     "ctaEmail": "Mail mij",
     "ctaResume": "CV (PDF)"
   },
@@ -66,7 +66,7 @@
     "howValue": "Snel leveren · Feedback krijgen · Itereren",
     "howSub": "Agile · CI/CD · AI-native workflow · Design Systems · Code Review · Mentoring",
     "whatIBuildWith": "Waarmee ik bouw",
-    "whatValue": "React · Next.js · TypeScript",
+    "whatValue": "TypeScript · Node.js · Kubernetes",
     "whatSub": "en nog 30 andere",
     "whatUsersSee": "Wat gebruikers zien",
     "whatMakesItWork": "Wat het laat werken",
@@ -88,7 +88,7 @@
   },
   "connect": {
     "headline": "Laten we iets bouwen dat {ertoe doet}",
-    "subtitle": "Ik sta altijd open om in contact te komen met productmanagers, designers en mede-engineers die geloven dat de beste technologie gebouwd wordt met de gebruiker centraal.",
+    "subtitle": "Werk je aan backendservices, infrastructuur of een full-stack product? Mail me en vertel wat je bouwt.",
     "downloadResume": "Download CV (PDF)",
     "copyright": "© {year} Alexei Bostan · Gebouwd met Next.js"
   }

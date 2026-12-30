@@ -48,7 +48,7 @@ function LanguageSwitcher({ className }: { className?: string }) {
               hrefLang={locale}
               lang={locale}
               aria-current={isCurrent ? "true" : undefined}
-              aria-label={names[locale]}
+              aria-label={`${locale.toUpperCase()}: ${names[locale]}`}
               onClick={rememberLanguageChoice}
               className={cn(
                 "flex h-11 min-w-11 items-center justify-center rounded-md px-2 font-mono-brand text-xs uppercase tracking-[1px] transition-colors",

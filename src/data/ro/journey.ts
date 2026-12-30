@@ -9,11 +9,11 @@ export const professionalJourney: JobEntry[] = [
     insight: "Unde am învățat să construiesc pentru utilizatori reali",
   },
   {
-    period: "2019 - 2020",
-    company: "Dedagroup",
-    role: "Developer",
-    description: "Developer pe proiecte de software enterprise.",
-    insight: "Construind software enterprise",
+    period: "Nov 2019 - Mai 2020",
+    company: "MC Engineering",
+    role: "Consultant IT",
+    description: "Consultant la Dedagroup, pentru clientul Intesa Sanpaolo. Am dezvoltat interfețe bancare cu framework-uri proprii bazate pe Angular 7 și pe GWT cu Java.",
+    insight: "Interfețe bancare pentru Intesa Sanpaolo",
   },
   {
     period: "Mai 2020 - Oct 2021",
@@ -26,7 +26,7 @@ export const professionalJourney: JobEntry[] = [
     period: "Nov 2021 - Sept 2025",
     company: "Deliverect",
     role: "Senior Software Engineer",
-    description: "Promovat la Senior Software Engineer pe parcursul colaborării. Am lucrat întâi la produse de marketing în Next.js și am construit prima iterație a sistemului de design Deliverect (2022–2023). Între 2023 și 2025 am lucrat pe frontend și backend la dashboard-ul de analiză Pulse, cu Python, FastAPI, Celery și PostgreSQL, MongoDB și BigQuery. Am condus inițiative tehnice și am fost mentor pentru membrii echipei.",
+    description: "Promovat la Senior Software Engineer pe parcursul colaborării. Am lucrat întâi la produse de marketing în Next.js și am construit prima iterație a sistemului de design Deliverect (2022–2023). Între 2023 și 2025 am lucrat pe frontend și backend la dashboard-ul de analiză Pulse, cu Python, FastAPI, Celery și PostgreSQL, MongoDB și BigQuery. Am condus inițiative tehnice și am fost mentor pentru membrii echipei. Am lucrat și aproape doi ani, trecând prin mai multe schimbări de direcție ale produsului, la Pulse Sentinel, care detectează și previne indisponibilitatea restaurantelor în aplicațiile de livrare.",
     insight: "Impact full-stack la scară",
   },
   {
@@ -40,7 +40,7 @@ export const professionalJourney: JobEntry[] = [
     period: "Nov 2025 - Prezent",
     company: "Tenpu",
     role: "Senior Software Engineer",
-    description: "Construiesc o platformă de achiziții publice enterprise care ajută achizitorii publici să gestioneze eficient procesele RFI și RFP. Lucrez pe întregul stack cu Next.js, TypeScript, tRPC, Zod, Tailwind UI, Remirror, Prisma și PostgreSQL pe Azure. Influențez deciziile tehnice, îmi asum responsabilitatea pentru funcționalități și mă concentrez pe crearea de produse care încântă clienții.",
-    insight: "Legătura dintre cod și valoarea pentru client",
+    description: "Construiesc o platformă de achiziții publice enterprise care ajută achizitorii publici să gestioneze procesele RFI și RFP. Am construit procesarea în fundal cu NATS JetStream și patru servicii worker, de la codul aplicației până în producție pe Kubernetes. Am mutat mediul de dezvoltare la un nou furnizor de cloud, am făcut lansările mai sigure și am configurat monitorizarea cu Prometheus și Grafana. Dezvolt și funcționalități de produs cu Next.js, TypeScript, tRPC, Prisma și PostgreSQL și contribui la stabilirea standardelor echipei.",
+    insight: "Servicii backend și infrastructura de sub ele",
   },
 ];

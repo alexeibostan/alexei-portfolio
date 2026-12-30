@@ -26,7 +26,7 @@ export function HeroSection({ yearsOfExperience }: { yearsOfExperience: number }
   };
 
   const stats = [
-    { label: t("stat1", { years: yearsOfExperience }), color: "#c4956a" },
+    { label: t("stat1"), color: "#c4956a" },
     { label: t("stat2"), color: "#8b9fbe" },
     { label: t("stat3"), color: "#58a6ff" },
     { label: t("stat4"), color: "#7ee787" },
@@ -70,7 +70,7 @@ export function HeroSection({ yearsOfExperience }: { yearsOfExperience: number }
           transition={{ duration: 0.6, delay: 0.8, ease: "easeOut" }}
           className="font-display text-xl md:text-[22px] font-light italic opacity-60 text-[#e8e4df]"
         >
-          {t("payoff")}
+          {t("payoff", { years: yearsOfExperience })}
         </motion.p>
 
         {/* Stat pills */}

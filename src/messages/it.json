@@ -20,22 +20,22 @@
   },
   "metadata": {
     "title": "Alexei Bostan – Senior Software Engineer",
-    "description": "Senior Software Engineer che unisce codice e valore per il cliente. {years}+ anni di sviluppo di software full-stack con l'empatia per l'utente al centro.",
-    "keywords": "Senior Software Engineer, Sviluppatore Full-Stack, React, Next.js, TypeScript, Node.js, Product-Minded Engineer, Empatia per l'utente, Ingegneria del Software, JavaScript, Sviluppo Web",
+    "description": "Senior Software Engineer: costruisco servizi backend e l'infrastruttura su cui girano. {years}+ anni di esperienza full-stack nel software per banche, ristorazione e appalti pubblici.",
+    "keywords": "Senior Software Engineer, Backend Engineer, Sviluppatore Full-Stack, Infrastruttura, Kubernetes, NATS, Node.js, TypeScript, Python, PostgreSQL, Next.js, React",
     "siteName": "Portfolio Alexei Bostan",
     "authorName": "Alexei Bostan",
     "authorJobTitle": "Senior Software Engineer"
   },
   "hero": {
     "roleLabel": "Senior Software Engineer @ Tenpu",
-    "headline": "Il software è una conversazione tra le persone che lo {costruiscono} e le persone che lo {usano}.",
-    "payoff": "Io mi assicuro che entrambe le parti siano ascoltate.",
-    "stat1": "{years}+ anni",
-    "stat2": "full-stack",
-    "stat3": "React",
-    "stat4": "Next.js",
-    "stat5": "TypeScript",
-    "stat6": "Node.js",
+    "headline": "Costruisco {servizi backend} e l'{infrastruttura} che li tiene in funzione.",
+    "payoff": "{years}+ anni nel software per banche, ristorazione e appalti pubblici.",
+    "stat1": "full-stack",
+    "stat2": "TypeScript",
+    "stat3": "Node.js",
+    "stat4": "Python",
+    "stat5": "PostgreSQL",
+    "stat6": "Kubernetes",
     "ctaEmail": "Scrivimi",
     "ctaResume": "Curriculum (PDF)"
   },
@@ -66,7 +66,7 @@
     "howValue": "Rilascia in fretta · Raccogli feedback · Itera",
     "howSub": "Agile · CI/CD · AI-native workflow · Design Systems · Code Review · Mentoring",
     "whatIBuildWith": "Con cosa costruisco",
-    "whatValue": "React · Next.js · TypeScript",
+    "whatValue": "TypeScript · Node.js · Kubernetes",
     "whatSub": "e altri 30",
     "whatUsersSee": "Ciò che gli utenti vedono",
     "whatMakesItWork": "Ciò che lo fa funzionare",
@@ -88,7 +88,7 @@
   },
   "connect": {
     "headline": "Costruiamo qualcosa che {conta}",
-    "subtitle": "Sono sempre felice di entrare in contatto con product manager, designer e colleghi ingegneri che credono che la migliore tecnologia sia costruita con l'utente al centro.",
+    "subtitle": "Lavori su servizi backend, infrastruttura o un prodotto full-stack? Scrivimi e raccontami cosa stai costruendo.",
     "downloadResume": "Scarica Curriculum (PDF)",
     "copyright": "© {year} Alexei Bostan · Costruito con Next.js"
   }
