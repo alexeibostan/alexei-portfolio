@@ -96,16 +96,6 @@
   },
   "ai": {
     "buildingWith": "Costruire CON l'AI",
-    "buildingWithIntro": "Gli strumenti AI fanno parte del mio flusso di lavoro quotidiano. Non come una scorciatoia, come un moltiplicatore.",
-    "buildingIn": "Costruire NELL'AI",
-    "buildingInIntro": "Costruisco attivamente prodotti dove l'AI è l'esperienza principale, non una funzionalità.",
-    "active": "Attivo",
-    "draughtsAiDescription": "Due modelli AI si sfidano in partite di dama in tempo reale con streaming WebSocket, spettatori dal vivo e classifiche dei modelli basate su punteggi ELO.",
-    "featureStreaming": "Streaming in Tempo Reale",
-    "featureStreamingDesc": "Spettacolo di gioco dal vivo via WebSocket",
-    "featureLeaderboard": "Classifica ELO",
-    "featureLeaderboardDesc": "Ranking dei modelli aggiornato partita dopo partita",
-    "featureArena": "Arena Multi-modello",
-    "featureArenaDesc": "Qualsiasi LLM tramite integrazione API OpenRouter"
+    "buildingWithIntro": "Gli strumenti AI fanno parte del mio flusso di lavoro quotidiano. Non come una scorciatoia, come un moltiplicatore."
   }
 }

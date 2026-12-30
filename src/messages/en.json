@@ -96,16 +96,6 @@
   },
   "ai": {
     "buildingWith": "Building WITH AI",
-    "buildingWithIntro": "AI tools are part of my daily engineering workflow. Not as a shortcut, as a multiplier.",
-    "buildingIn": "Building IN AI",
-    "buildingInIntro": "Actively building products where AI is the core experience, not a feature.",
-    "active": "Active",
-    "draughtsAiDescription": "Two AI models face off in real-time draughts matches with WebSocket streaming, live spectating, and model leaderboards powered by ELO ratings.",
-    "featureStreaming": "Real-time Streaming",
-    "featureStreamingDesc": "WebSocket-powered live game spectating",
-    "featureLeaderboard": "ELO Leaderboard",
-    "featureLeaderboardDesc": "Model rankings tracked across matches",
-    "featureArena": "Multi-model Arena",
-    "featureArenaDesc": "Any LLM via OpenRouter API integration"
+    "buildingWithIntro": "AI tools are part of my daily engineering workflow. Not as a shortcut, as a multiplier."
   }
 }

@@ -96,16 +96,6 @@
   },
   "ai": {
     "buildingWith": "Bouwen MET AI",
-    "buildingWithIntro": "AI-tools maken deel uit van mijn dagelijkse workflow. Niet als een shortcut, als een versterker.",
-    "buildingIn": "Bouwen IN AI",
-    "buildingInIntro": "Actief producten bouwen waar AI de kernervaring is, niet een functie.",
-    "active": "Actief",
-    "draughtsAiDescription": "Twee AI-modellen nemen het tegen elkaar op in realtime dampartijen met WebSocket-streaming, live meekijken en modelranglijsten op basis van ELO-ratings.",
-    "featureStreaming": "Realtime Streaming",
-    "featureStreamingDesc": "WebSocket-gestuurde live spelweergave",
-    "featureLeaderboard": "ELO-ranglijst",
-    "featureLeaderboardDesc": "Modelrankings bijgehouden per wedstrijd",
-    "featureArena": "Multi-model Arena",
-    "featureArenaDesc": "Elk LLM via OpenRouter API-integratie"
+    "buildingWithIntro": "AI-tools maken deel uit van mijn dagelijkse workflow. Niet als een shortcut, als een versterker."
   }
 }
