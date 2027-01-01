@@ -4,6 +4,8 @@ export interface SEOConfig {
   title: string
   description: string
   url: string
+  /** Path below the locale, such as "health-check/". Empty for the home page. */
+  path?: string
   locale: string
   siteName: string
   authorName: string
@@ -20,6 +22,7 @@ export function generateSEOMetadata(config: SEOConfig): Metadata {
     title,
     description,
     url,
+    path = '',
     locale,
     siteName,
     authorName,
@@ -57,10 +60,10 @@ export function generateSEOMetadata(config: SEOConfig): Metadata {
     alternates: {
       canonical: url,
       languages: {
-        en: `${baseUrl}/en/`,
-        nl: `${baseUrl}/nl/`,
-        it: `${baseUrl}/it/`,
-        ro: `${baseUrl}/ro/`,
+        en: `${baseUrl}/en/${path}`,
+        nl: `${baseUrl}/nl/${path}`,
+        it: `${baseUrl}/it/${path}`,
+        ro: `${baseUrl}/ro/${path}`,
       },
     },
     openGraph: {

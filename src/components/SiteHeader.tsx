@@ -26,7 +26,7 @@ function rememberLanguageChoice() {
   }
 }
 
-function LanguageSwitcher({ className }: { className?: string }) {
+function LanguageSwitcher({ className, path }: { className?: string; path: string }) {
   const t = useTranslations("navigation");
   const tLang = useTranslations("languages");
   const current = useLocale();
@@ -44,7 +44,7 @@ function LanguageSwitcher({ className }: { className?: string }) {
         return (
           <li key={locale}>
             <Link
-              href={`/${locale}/`}
+              href={`/${locale}/${path}`}
               hrefLang={locale}
               lang={locale}
               aria-current={isCurrent ? "true" : undefined}
@@ -66,8 +66,11 @@ function LanguageSwitcher({ className }: { className?: string }) {
   );
 }
 
-export function SiteHeader() {
+/** `path` is the page below the locale; empty on the home page, where the nav links are plain anchors. */
+export function SiteHeader({ path = "" }: { path?: string }) {
   const t = useTranslations("navigation");
+  const locale = useLocale();
+  const homePrefix = path === "" ? "" : `/${locale}/`;
   const [open, setOpen] = useState(false);
 
   // Close the mobile menu with Escape
@@ -95,7 +98,7 @@ export function SiteHeader() {
       <header className="sticky top-0 z-50 border-b border-white/[0.06] bg-[#0a0a0a]/80 backdrop-blur-md">
         <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4 md:px-8">
           <a
-            href="#story"
+            href={`${homePrefix}#story`}
             aria-label={t("home")}
             className="flex h-11 items-center font-display text-lg text-[#e8e4df]"
           >
@@ -107,14 +110,14 @@ export function SiteHeader() {
             <ul className="flex items-center gap-1">
               {NAV_ITEMS.map((item) => (
                 <li key={item.key}>
-                  <a href={item.href} className={linkClass}>
+                  <a href={`${homePrefix}${item.href}`} className={linkClass}>
                     {t(item.key)}
                   </a>
                 </li>
               ))}
             </ul>
             <div className="mx-2 h-5 w-px bg-white/10" aria-hidden="true" />
-            <LanguageSwitcher />
+            <LanguageSwitcher path={path} />
           </nav>
 
           {/* Mobile toggle */}
@@ -140,13 +143,13 @@ export function SiteHeader() {
           <ul className="flex flex-col py-2">
             {NAV_ITEMS.map((item) => (
               <li key={item.key}>
-                <a href={item.href} onClick={() => setOpen(false)} className={linkClass}>
+                <a href={`${homePrefix}${item.href}`} onClick={() => setOpen(false)} className={linkClass}>
                   {t(item.key)}
                 </a>
               </li>
             ))}
           </ul>
-          <LanguageSwitcher className="gap-1 border-t border-white/[0.06] pt-2" />
+          <LanguageSwitcher path={path} className="gap-1 border-t border-white/[0.06] pt-2" />
         </nav>
       </header>
     </>

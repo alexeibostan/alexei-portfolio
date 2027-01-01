@@ -33,8 +33,12 @@ function saEvent(name: string, metadata?: SaMetadata): void {
 
 export type SocialNetwork = "email" | "linkedin" | "github" | "instagram";
 
+export type BookingPlacement = "hero" | "small" | "full";
+
 export const analytics = {
   socialClick: (network: SocialNetwork) => saEvent(`social_click_${network}`),
+  offerView: () => saEvent("offer_link_click"),
+  bookingClick: (placement: BookingPlacement) => saEvent(`booking_click_${placement}`),
   resumeDownload: () => saEvent("resume_download"),
   languageAutoRedirect: (to: string, from: string) =>
     saEvent(`language_auto_redirect_${to}`, { from }),

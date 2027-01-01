@@ -4,6 +4,7 @@ import Script from "next/script";
 import { generateSEOMetadata, generatePersonSchema, generateWebsiteSchema, type SEOConfig } from '@/lib/metadata';
 import StructuredData from '@/components/StructuredData';
 import { yearsOfExperience } from '@/lib/career';
+import { CHECK_PATH } from '@/lib/routes';
 import Body from '@/app/[locale]/Body';
 
 async function getSEOConfig(locale: string): Promise<SEOConfig> {
@@ -29,6 +30,19 @@ async function getSEOConfig(locale: string): Promise<SEOConfig> {
 
 export async function generateLocaleMetadata(locale: string) {
   return generateSEOMetadata(await getSEOConfig(locale));
+}
+
+export async function generateCheckMetadata(locale: string) {
+  const t = await getTranslations({ locale, namespace: 'check' });
+  const config = await getSEOConfig(locale);
+  return generateSEOMetadata({
+    ...config,
+    title: t('metaTitle'),
+    description: t('metaDescription'),
+    url: `${config.url}/${CHECK_PATH}`,
+    path: CHECK_PATH,
+    keywords: undefined,
+  });
 }
 
 // Full HTML document for a locale: <html>, structured data, i18n provider

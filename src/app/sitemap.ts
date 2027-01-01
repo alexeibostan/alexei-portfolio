@@ -1,6 +1,7 @@
 import { execSync } from 'node:child_process'
 import type { MetadataRoute } from 'next'
 import { locales } from '@/i18n'
+import { CHECK_PATH } from '@/lib/routes'
 
 export const dynamic = 'force-static'
 
@@ -17,15 +18,17 @@ const lastModified: string = (() => {
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://alexeibostan.com'
 
-  const languages = Object.fromEntries(
-    locales.map((l) => [l, `${baseUrl}/${l}/`])
-  )
+  return ['', CHECK_PATH].flatMap((path) => {
+    const languages = Object.fromEntries(
+      locales.map((l) => [l, `${baseUrl}/${l}/${path}`])
+    )
 
-  return locales.map((locale) => ({
-    url: `${baseUrl}/${locale}/`,
-    lastModified,
-    changeFrequency: 'monthly' as const,
-    priority: 1,
-    alternates: { languages },
-  }))
+    return locales.map((locale) => ({
+      url: `${baseUrl}/${locale}/${path}`,
+      lastModified,
+      changeFrequency: 'monthly' as const,
+      priority: path === '' ? 1 : 0.8,
+      alternates: { languages },
+    }))
+  })
 }
