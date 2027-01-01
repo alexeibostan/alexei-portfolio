@@ -46,7 +46,7 @@ export function WorkSection({ projects }: WorkSectionProps) {
         <div className="max-w-6xl mx-auto">
           {/* Section header */}
           <div className="flex items-center gap-4 mb-12">
-            <span className="font-mono-brand text-xs text-[hsl(var(--primary))] opacity-60 tracking-[1px]">
+            <span className="font-mono-brand text-xs text-[hsl(var(--primary))] opacity-80 tracking-[1px]">
               02
             </span>
             <h2 className="font-display text-2xl text-[#e8e4df] font-light">
@@ -180,7 +180,7 @@ export function WorkSection({ projects }: WorkSectionProps) {
                 <button
                   type="button"
                   key={`${project.company}-${project.name}-${i}`}
-                  aria-label={tWork("showDetails", { name: project.name })}
+                  aria-describedby={`project-hint-${i}`}
                   onClick={() => {
                     analytics.projectView(project.name);
                     userSelected.current = true;
@@ -221,6 +221,15 @@ export function WorkSection({ projects }: WorkSectionProps) {
                 </button>
               );
             })}
+          </div>
+
+          {/* Screen reader hints for the cards, referenced by aria-describedby */}
+          <div hidden>
+            {projects.map((project, i) => (
+              <span key={`${project.company}-${project.name}`} id={`project-hint-${i}`}>
+                {tWork("showDetails", { name: project.name })}
+              </span>
+            ))}
           </div>
 
           {/* Full details of the non-featured projects: visually hidden, kept in the HTML for screen readers and crawlers */}

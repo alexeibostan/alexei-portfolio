@@ -9,11 +9,11 @@ export const professionalJourney: JobEntry[] = [
     insight: "Waar ik leerde bouwen voor echte gebruikers",
   },
   {
-    period: "2019 - 2020",
-    company: "Dedagroup",
-    role: "Developer",
-    description: "Developer bij enterprise-softwareprojecten.",
-    insight: "Enterprise-software bouwen",
+    period: "Nov 2019 - Mei 2020",
+    company: "MC Engineering",
+    role: "IT-consultant",
+    description: "Consultant bij Dedagroup, voor de klant Intesa Sanpaolo. Frontends voor bankapplicaties ontwikkeld met eigen frameworks op basis van Angular 7 en van GWT met Java.",
+    insight: "Frontends voor Intesa Sanpaolo",
   },
   {
     period: "Mei 2020 - Okt 2021",
@@ -26,7 +26,7 @@ export const professionalJourney: JobEntry[] = [
     period: "Nov 2021 - Sep 2025",
     company: "Deliverect",
     role: "Senior Software Engineer",
-    description: "Gepromoveerd tot Senior Software Engineer tijdens mijn tijd daar. Werkte eerst aan marketingproducten in Next.js en bouwde de eerste iteratie van Deliverects design system (2022–2023). Van 2023 tot 2025 werkte ik aan frontend en backend van het Pulse analytics-dashboard, met Python, FastAPI, Celery en PostgreSQL, MongoDB en BigQuery. Leidde technische initiatieven en begeleidde teamleden.",
+    description: "Gepromoveerd tot Senior Software Engineer tijdens mijn tijd daar. Werkte eerst aan marketingproducten in Next.js en bouwde de eerste iteratie van Deliverects design system (2022–2023). Van 2023 tot 2025 werkte ik aan frontend en backend van het Pulse analytics-dashboard, met Python, FastAPI, Celery en PostgreSQL, MongoDB en BigQuery. Leidde technische initiatieven en begeleidde teamleden. Daarnaast werkte ik bijna twee jaar, door meerdere koerswijzigingen van het product heen, aan Pulse Sentinel, dat uitval van restaurants op bezorgapps detecteert en voorkomt.",
     insight: "Full-stack impact op schaal",
   },
   {
@@ -40,7 +40,7 @@ export const professionalJourney: JobEntry[] = [
     period: "Nov 2025 - Heden",
     company: "Tenpu",
     role: "Senior Software Engineer",
-    description: "Bouw een enterprise-grade aanbestedingsplatform dat publieke inkopers helpt RFI- en RFP-processen efficiënt te beheren. Werk over de volledige stack met Next.js, TypeScript, tRPC, Zod, Tailwind UI, Remirror, Prisma en PostgreSQL op Azure. Beïnvloed technische beslissingen, neem eigenaarschap van features en focus op het creëren van producten waar klanten blij van worden.",
-    insight: "Code en klantwaarde verbinden",
+    description: "Bouw een enterprise-grade aanbestedingsplatform dat publieke inkopers helpt RFI- en RFP-processen te beheren. Bouwde de achtergrondverwerking met NATS JetStream en vier workerservices, van applicatiecode tot productie op Kubernetes. Verhuisde de ontwikkelomgeving naar een nieuwe cloudprovider, maakte releases veiliger en zette monitoring op met Prometheus en Grafana. Bouw ook productfeatures met Next.js, TypeScript, tRPC, Prisma en PostgreSQL, en help teamstandaarden te bepalen.",
+    insight: "Backendservices en de infrastructuur eronder",
   },
 ];
